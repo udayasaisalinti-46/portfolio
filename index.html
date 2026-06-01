@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salinti Udaya Sai | Data Science & Frontend Developer Portfolio</title>
+    
+    <!-- Meta Descriptions for SEO -->
+    <meta name="description" content="Portfolio of Salinti Udaya Sai, a B.Tech CSE (Data Science) student, Frontend Web Developer, and Academic Gold Medalist. Discover interactive projects, skills visualizations, and automated dashboards.">
+    <meta name="keywords" content="Salinti Udaya Sai, Data Science Portfolio, B.Tech CSE DS, Frontend Developer, Web Developer Portfolio, JNTUGV, Srikakulam Developer">
+    <meta name="author" content="Salinti Udaya Sai">
+
+    <!-- Google Fonts: Outfit (Headings) & Inter (Body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&family=Fira+Code:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Chart.js CDN for interactive visualizations -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Scroll Progress Bar -->
+    <div id="scroll-progress"></div>
+
+    <!-- Blur Glass Header -->
+    <header id="main-header">
+        <div class="header-container">
+            <a href="#home" class="logo">
+                <span class="logo-icon">&lt;US/&gt;</span>
+                <span class="logo-text">Udaya Sai</span>
+            </a>
+            
+            <nav id="nav-menu">
+                <a href="#home" class="nav-link active" id="nav-home">Home</a>
+                <a href="#analytics" class="nav-link" id="nav-analytics">Analytics Hub</a>
+                <a href="#timeline" class="nav-link" id="nav-timeline">Timeline</a>
+                <a href="#projects" class="nav-link" id="nav-projects">Projects</a>
+                <a href="#certs" class="nav-link" id="nav-certs">Certificates</a>
+                <a href="#cli" class="nav-link" id="nav-cli">CLI Console</a>
+                <a href="#contact" class="nav-link" id="nav-contact">Contact</a>
+            </nav>
+
+            <div class="header-actions">
+                <button id="theme-toggle" aria-label="Toggle light/dark theme" title="Toggle Theme">
+                    <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364-6.364l-.707.707M6.343 17.657l-.707.707m0-12.728l.707.707m12.728 12.728l.707.707M12 8a4 4 0 100 8 4 4 0 000-8z" />
+                    </svg>
+                    <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
+                    </svg>
+                </button>
+                <button id="mobile-nav-toggle" aria-label="Toggle navigation menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="grid-container">
+                <div class="hero-content">
+                    <div class="badge-container">
+                        <span class="hero-badge">B.Tech CSE (Data Science)</span>
+                        <span class="hero-badge badge-accent">Gold Medalist 🥇</span>
+                    </div>
+                    <h1 class="hero-title">Salinti Udaya Sai</h1>
+                    <h2 class="hero-subtitle">I am a <span id="typewriter"></span><span class="cursor">|</span></h2>
+                    
+                    <p class="hero-objective">
+                        As a motivated Data Science student, I apply analytical, statistical, and programming skills to derive meaningful insights from data, solve real-world challenges, and engineer responsive, modern user interfaces.
+                    </p>
+
+                    <div class="hero-cta">
+                        <!-- We offer an action that prints/opens resume -->
+                        <button id="download-resume" class="btn btn-primary" onclick="window.print()">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" class="btn-icon">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+                            </svg>
+                            Print/Save Resume PDF
+                        </button>
+                        <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/in/udaya-sai-salinti-831a61324" target="_blank" rel="noopener" aria-label="LinkedIn Profile" id="linkedin-link">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.79M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+                            </svg>
+                        </a>
+                        <a href="mailto:udayasaisalinti@gmail.com" aria-label="Email Address" id="email-link">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                <polyline points="22,6 12,13 2,6"/>
+                            </svg>
+                        </a>
+                        <a href="tel:+91832822659" aria-label="Phone Call" id="phone-link">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Hero Interactive Metrics Card -->
+                <div class="hero-visual">
+                    <div class="profile-portrait-wrapper">
+                        <img src="profile.png" alt="Salinti Udaya Sai Profile Picture" class="profile-img">
+                    </div>
+                    <div class="metrics-grid-card glass-panel">
+                        <div class="card-header">
+                            <div class="dots">
+                                <span class="dot red"></span>
+                                <span class="dot yellow"></span>
+                                <span class="dot green"></span>
+                            </div>
+                            <span class="card-title-text">core_metrics.json</span>
+                        </div>
+                        <div class="card-body">
+                            <div class="metric-item">
+                                <span class="metric-val">9.28</span>
+                                <span class="metric-lbl">B.Tech CGPA (DS) Topper</span>
+                            </div>
+                            <div class="metric-item">
+                                <span class="metric-val">100%</span>
+                                <span class="metric-lbl">SSC Secondary Grade</span>
+                            </div>
+                            <div class="metric-item">
+                                <span class="metric-val">6+ Wks</span>
+                                <span class="metric-lbl">AICTE/IBM Internship</span>
+                            </div>
+                            <div class="metric-item">
+                                <span class="metric-val">3+</span>
+                                <span class="metric-lbl">Hackathons & Workshops</span>
+                            </div>
+                        </div>
+                        <div class="card-footer">
+                            <span class="console-timestamp">// Last updated: June 2026</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Statistical Analytics Hub -->
+        <section id="analytics" class="analytics-section">
+            <div class="section-header">
+                <h2 class="section-title">Statistical Analytics Hub</h2>
+                <p class="section-desc">Because data is the source of truth, here is my academic trajectory, skill inventory, and multilingual capability plotted statistically.</p>
+            </div>
+
+            <div class="analytics-grid">
+                <!-- Academic Trajectory -->
+                <div class="analytics-card glass-panel" id="acad-chart-card">
+                    <h3 class="card-title">Academic Score Progression</h3>
+                    <div class="chart-wrapper">
+                        <canvas id="academicTrajectoryChart"></canvas>
+                    </div>
+                    <div class="chart-stats-info">
+                        <div class="stat-badge">🥇 3rd Year Topper</div>
+                        <div class="stat-badge">📈 Visakha School 100% Record</div>
+                    </div>
+                </div>
+
+                <!-- Skill Inventory Matrix -->
+                <div class="analytics-card glass-panel" id="skills-chart-card">
+                    <h3 class="card-title">Technical Skill Inventory</h3>
+                    <div class="chart-wrapper">
+                        <canvas id="skillsRadarChart"></canvas>
+                    </div>
+                    <div class="skill-category-selectors">
+                        <button class="skill-btn active" onclick="updateSkillChart('all')">All</button>
+                        <button class="skill-btn" onclick="updateSkillChart('programming')">Languages</button>
+                        <button class="skill-btn" onclick="updateSkillChart('web')">Web & DB</button>
+                    </div>
+                </div>
+
+                <!-- Languages Matrix -->
+                <div class="analytics-card glass-panel" id="languages-chart-card">
+                    <h3 class="card-title">Multilingual Proficiencies</h3>
+                    <div class="chart-wrapper">
+                        <canvas id="languageMatrixChart"></canvas>
+                    </div>
+                    <div class="languages-legend">
+                        <div class="legend-item"><span class="legend-color speak"></span>Speak</div>
+                        <div class="legend-item"><span class="legend-color read"></span>Read</div>
+                        <div class="legend-item"><span class="legend-color write"></span>Write</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Professional Timeline -->
+        <section id="timeline" class="timeline-section">
+            <div class="section-header">
+                <h2 class="section-title">Academic & Professional Journey</h2>
+                <p class="section-desc">A chronological walkthrough of my industrial experience, workshops, hackathons, and education.</p>
+            </div>
+
+            <div class="timeline-container">
+                <!-- Timeline Line -->
+                <div class="timeline-line"></div>
+
+                <!-- Item 1: B.Tech -->
+                <div class="timeline-item right-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-panel">
+                        <span class="timeline-date">Pursuing (2023 - Present)</span>
+                        <h3 class="timeline-title">B.Tech in CSE (Data Science)</h3>
+                        <h4 class="timeline-subtitle">Aditya Institute of Technology and Management, Tekkali (JNTUGV)</h4>
+                        <p class="timeline-text">
+                            Currently maintaining a stellar cumulative grade of <strong>9.28 CGPA</strong>. Awarded the prestigious <strong>Academic Excellence Gold Medal</strong> in the 3rd year.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Item 2: IBM Internship -->
+                <div class="timeline-item left-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-panel">
+                        <span class="timeline-date">Aug 2023 - Sep 2023 (6 Weeks)</span>
+                        <h3 class="timeline-title">Front End Web Development Intern</h3>
+                        <h4 class="timeline-subtitle">Edunet Foundation (AICTE & IBM SkillsBuild Collaboration)</h4>
+                        <p class="timeline-text">
+                            Developed high-performance front-end web applications. Gained comprehensive practical insights into responsive layout design, framework integrations, and modern UI practices.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Item 3: Intermediate -->
+                <div class="timeline-item right-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-panel">
+                        <span class="timeline-date">2021 - 2023</span>
+                        <h3 class="timeline-title">Intermediate Education (MPC)</h3>
+                        <h4 class="timeline-subtitle">Sri Chaitanya Junior College, Srikakulam</h4>
+                        <p class="timeline-text">
+                            Scored a remarkable <strong>98.3%</strong> under the Board of Intermediate Education, Andhra Pradesh, showcasing strong mathematical and analytical fundamentals.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Item 4: Co-curricular Hackathons -->
+                <div class="timeline-item left-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-panel">
+                        <span class="timeline-date">Co-Curricular Highlights</span>
+                        <h3 class="timeline-title">Hackathons & Workshops</h3>
+                        <ul class="timeline-list">
+                            <li><strong>24-Hour Web Hackathon:</strong> Competed at AITAM College engineering and presenting rapid prototype features.</li>
+                            <li><strong>24-Hour Vibe Coding Hackathon:</strong> Participated at ANITS showcasing agile problem solving under intense constraints.</li>
+                            <li><strong>Data Analytics Workshop:</strong> Organized by AITAM Student Activity Council (SAC) mastering pipeline principles.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Item 5: Schooling -->
+                <div class="timeline-item right-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-panel">
+                        <span class="timeline-date">Completed 2021</span>
+                        <h3 class="timeline-title">SSC Secondary Education</h3>
+                        <h4 class="timeline-subtitle">Visakha High School, Srikakulam</h4>
+                        <p class="timeline-text">
+                            Achieved a perfect **100%** grade under the Board of Secondary Education, Andhra Pradesh.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Project Showroom -->
+        <section id="projects" class="projects-section">
+            <div class="section-header">
+                <h2 class="section-title">Interactive Project Showroom</h2>
+                <p class="section-desc">Experience my technical capabilities hands-on through dynamic simulators embedded directly inside the cards below.</p>
+            </div>
+
+            <div class="projects-grid">
+                <!-- Project 1: Gym Management System -->
+                <div class="project-card glass-panel" id="gym-project-card">
+                    <div class="project-header">
+                        <div class="project-tags">
+                            <span class="tag">HTML5</span>
+                            <span class="tag">CSS3</span>
+                            <span class="tag">JavaScript</span>
+                            <span class="tag font-bold">Frontend System</span>
+                        </div>
+                        <h3 class="project-title">Gym Management System</h3>
+                    </div>
+                    
+                    <p class="project-desc">
+                        A robust, responsive web application offering an interactive interface for managing memberships, attendance tracking, and physical workout progress tracking.
+                    </p>
+
+                    <!-- GYM SIMULATOR INTERFACE -->
+                    <div class="gym-simulator">
+                        <div class="sim-header">
+                            <span class="sim-dot"></span>
+                            <span class="sim-title">Live Simulator Panel</span>
+                        </div>
+                        <div class="sim-body" id="gym-sim-screen">
+                            <div class="sim-welcome">
+                                <h5>Welcome to GymFit Manager</h5>
+                                <p>Click a simulated action to see responsive rendering logic:</p>
+                                <div class="sim-buttons">
+                                    <button class="sim-btn" onclick="runGymSimulation('dashboard')">Member Dashboard</button>
+                                    <button class="sim-btn" onclick="runGymSimulation('attendance')">Check Attendance</button>
+                                    <button class="sim-btn" onclick="runGymSimulation('workout')">Track Workout</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2: Data Science Analytics Sandbox -->
+                <div class="project-card glass-panel" id="ds-project-card">
+                    <div class="project-header">
+                        <div class="project-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">Data Analysis</span>
+                            <span class="tag">Statistics</span>
+                            <span class="tag font-bold">DS Sandbox</span>
+                        </div>
+                        <h3 class="project-title">Data Science Interactive Sandbox</h3>
+                    </div>
+                    
+                    <p class="project-desc">
+                        An interactive simulator visualizing key statistical metrics. Adjust the sample population parameters to dynamically trigger data processing models in real-time.
+                    </p>
+
+                    <!-- STATISTICS SANDBOX -->
+                    <div class="sandbox-simulator">
+                        <div class="slider-group">
+                            <div class="slider-label">
+                                <span>Population Size (N)</span>
+                                <span id="n-val">200</span>
+                            </div>
+                            <input type="range" id="param-n" min="50" max="500" value="200" class="sim-slider">
+                        </div>
+                        <div class="slider-group">
+                            <div class="slider-label">
+                                <span>Target Mean (μ)</span>
+                                <span id="mean-val">75</span>
+                            </div>
+                            <input type="range" id="param-mean" min="30" max="120" value="75" class="sim-slider">
+                        </div>
+
+                        <div class="sandbox-results">
+                            <div class="result-box">
+                                <span class="res-label">Standard Error</span>
+                                <span class="res-value" id="res-se">0.71</span>
+                            </div>
+                            <div class="result-box">
+                                <span class="res-label">Confidence Interval (95%)</span>
+                                <span class="res-value" id="res-ci">[73.6, 76.4]</span>
+                            </div>
+                        </div>
+
+                        <div class="sandbox-visual-plot">
+                            <!-- Custom SVG to draw dynamically simulated bells curves -->
+                            <svg id="bell-curve-svg" viewBox="0 0 300 100">
+                                <path id="curve-path" d="" fill="rgba(99, 102, 241, 0.15)" stroke="var(--color-primary)" stroke-width="2.5"></path>
+                                <line id="mean-line" x1="150" y1="10" x2="150" y2="100" stroke="var(--color-accent)" stroke-dasharray="3,3" stroke-width="1.5"></line>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications & Achievements -->
+        <section id="certs" class="certs-section">
+            <div class="section-header">
+                <h2 class="section-title">Certifications & Achievements</h2>
+                <p class="section-desc">Validations of my skills and extra-curricular dedication issued by global institutions.</p>
+            </div>
+
+            <div class="certs-grid">
+                <!-- Cert 1 -->
+                <div class="cert-card glass-panel">
+                    <div class="cert-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                        </svg>
+                    </div>
+                    <h3 class="cert-title">Web Development Fundamentals</h3>
+                    <p class="cert-issuer">IBM / IBM SkillsBuild</p>
+                    <p class="cert-desc">Comprehensive certification validating understanding of core web markup, styling rules, responsive interfaces, and client scripting modules.</p>
+                </div>
+
+                <!-- Cert 2 -->
+                <div class="cert-card glass-panel">
+                    <div class="cert-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z" />
+                        </svg>
+                    </div>
+                    <h3 class="cert-title">AI & Web Development</h3>
+                    <p class="cert-issuer">IBM SkillsBuild Platform</p>
+                    <p class="cert-desc">Cross-disciplinary program covering AI integrations in interfaces, basic modeling, and modern developer deployment guidelines.</p>
+                </div>
+
+                <!-- Cert 3 -->
+                <div class="cert-card glass-panel">
+                    <div class="cert-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+                        </svg>
+                    </div>
+                    <h3 class="cert-title">Programming in Python & Java</h3>
+                    <p class="cert-issuer">Infosys Springboard Platform</p>
+                    <p class="cert-desc">Advanced courses in core programming methodologies, object-oriented concepts, algorithms, and practical application logic.</p>
+                </div>
+
+                <!-- Cert 4 -->
+                <div class="cert-card glass-panel">
+                    <div class="cert-icon accent-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v13m0-13V6a2 2 0 112 2h-2zm0 0V5.5A2.5 2.5 0 109.5 8H12zm-7.463 8.537a2 2 0 011.696-2.195l1.396-.155m1.397-1.397a6.002 6.002 0 00-3.86 1.817l-.318.318a6.002 6.002 0 001.817 3.86l.319-.319" />
+                        </svg>
+                    </div>
+                    <h3 class="cert-title">NSS Active Member</h3>
+                    <p class="cert-issuer">National Service Scheme</p>
+                    <p class="cert-desc">Dedicated social volunteer organizing health drives, clean-up initiatives, and community service operations across Srikakulam district.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Developer CLI Console -->
+        <section id="cli" class="cli-section">
+            <div class="section-header">
+                <h2 class="section-title">Developer Interactive Console</h2>
+                <p class="section-desc">Are you a tech recruiter? Query this portfolio via a dynamic command line interface below.</p>
+            </div>
+
+            <div class="cli-container glass-panel">
+                <div class="cli-header">
+                    <div class="dots">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                    </div>
+                    <span class="cli-title-text">uday@developer-portfolio: ~</span>
+                </div>
+                <div class="cli-body" id="cli-output-container">
+                    <div class="cli-line">Welcome to Salinti Udaya Sai's interactive command center.</div>
+                    <div class="cli-line">Type <span class="cmd-highlight">help</span> to view all available commands.</div>
+                    <br>
+                </div>
+                <div class="cli-input-line">
+                    <span class="cli-prompt">uday@portfolio:~$</span>
+                    <input type="text" id="cli-input" autocomplete="off" autofocus placeholder="Type here..." aria-label="Terminal Input">
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <div class="section-header">
+                <h2 class="section-title">Connect With Me</h2>
+                <p class="section-desc">Let's build something data-driven! Send a message or get in touch through my active portals.</p>
+            </div>
+
+            <div class="grid-container contact-layout">
+                <!-- Info cards -->
+                <div class="contact-info">
+                    <div class="info-card glass-panel">
+                        <div class="info-item">
+                            <span class="info-icon">📍</span>
+                            <div class="info-details">
+                                <span class="info-lbl">Address</span>
+                                <span class="info-val">D.no. 5-44, Peddapadu, Srikakulam, Andhra Pradesh, 532401</span>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-icon">✉️</span>
+                            <div class="info-details">
+                                <span class="info-lbl">Email</span>
+                                <a href="mailto:udayasaisalinti@gmail.com" class="info-val info-link">udayasaisalinti@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-icon">📞</span>
+                            <div class="info-details">
+                                <span class="info-lbl">Contact</span>
+                                <a href="tel:+91832822659" class="info-val info-link">+91-832822659</a>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-icon">🎮</span>
+                            <div class="info-details">
+                                <span class="info-lbl">Hobbies</span>
+                                <span class="info-val">Listening to music, playing outdoor games</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Interactive Form -->
+                <div class="contact-form-container">
+                    <form id="portfolio-contact-form" class="glass-panel" onsubmit="handleFormSubmission(event)">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="form-name">Full Name</label>
+                                <input type="text" id="form-name" required placeholder="John Doe">
+                            </div>
+                            <div class="form-group">
+                                <label for="form-email">Email Address</label>
+                                <input type="email" id="form-email" required placeholder="john@example.com">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="form-subject">Subject</label>
+                            <input type="text" id="form-subject" required placeholder="Job Opportunity / Collaboration">
+                        </div>
+                        <div class="form-group">
+                            <label for="form-message">Your Message</label>
+                            <textarea id="form-message" rows="5" required placeholder="Hi Udaya Sai, I saw your portfolio and..."></textarea>
+                        </div>
+                        
+                        <div id="form-feedback" class="form-feedback-msg hidden"></div>
+
+                        <button type="submit" class="btn btn-primary" id="form-submit-btn">
+                            Send Dynamic Message
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" class="btn-icon">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8" />
+                            </svg>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-declaration">
+                <span class="dec-badge">Declaration</span>
+                <p>"I do hereby declare that the details furnished above are true to the best of my knowledge."</p>
+                <span class="signature">S. Udaya Sai</span>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Salinti Udaya Sai. Crafted with premium analytical and design principles.</p>
+                <div class="footer-links">
+                    <a href="https://www.linkedin.com/in/udaya-sai-salinti-831a61324" target="_blank" rel="noopener">LinkedIn</a>
+                    <a href="mailto:udayasaisalinti@gmail.com">Email</a>
+                    <a href="tel:+91832822659">Call</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Core App JS -->
+    <script src="app.js"></script>
+</body>
+</html>
